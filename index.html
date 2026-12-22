@@ -80,6 +80,9 @@ footer{text-align:center;font-size:.85rem;padding:20px;color:#6b7468}
  .videos{grid-template-columns:1fr 1fr}
 }
 @media (max-width:480px){.services{grid-template-columns:1fr}}
+.flyer{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.flyer img{width:100%;border-radius:16px;box-shadow:0 16px 36px rgba(0,0,0,.25)}
+@media (max-width:820px){.flyer{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -153,6 +156,17 @@ footer{text-align:center;font-size:.85rem;padding:20px;color:#6b7468}
    <span>near the DSD office, Wynberg, Cape Town</span>
    <span class="btn call">Open in Google Maps</span>
   </a>
+ </div>
+</section>
+
+<section>
+ <div class="wrap flyer">
+  <img src="flyer.jpg" alt="John's Gardening Services flyer: tree felling expert, Wynberg, Cape Town, 065 523 2009" loading="lazy">
+  <div>
+   <h2>Share John's flyer</h2>
+   <p class="sub">Know someone with a tree that needs to come down or a garden that needs work? Send them John's flyer.</p>
+   <a class="btn wa" href="flyer.jpg" download="Johns-Gardening-Services-flyer.jpg">Download the flyer</a>
+  </div>
  </div>
 </section>
 
